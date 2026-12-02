@@ -57,39 +57,50 @@ section:nth-child(even){background:linear-gradient(160deg,#F7EFE0,#F0E4CC)}
 .nav-p:hover{border-color:var(--gold);background:#fff}
 .nav-p.b{border-color:var(--blb);color:var(--bl)}
 
-/* ТИПИ ЖИРІВ */
-.fat-cards{display:flex;flex-direction:column;gap:8px}
-.fat-card{display:flex;gap:12px;align-items:flex-start;border-radius:12px;padding:12px 14px}
-.fat-card.mono{background:var(--blp);border:1.5px solid var(--blb)}
-.fat-card.o3{background:rgba(100,200,130,.1);border:1.5px solid rgba(100,200,130,.3)}
-.fat-card.o6{background:var(--orp);border:1.5px solid var(--orb)}
-.fat-card.sat{background:var(--redp);border:1.5px solid var(--redb)}
-.fat-icon{font-size:1.3rem;flex-shrink:0;margin-top:2px}
-.fat-title{font-size:13px;font-weight:500;margin-bottom:3px}
-.fat-card.mono .fat-title{color:var(--bl)}
-.fat-card.o3 .fat-title{color:#4A7040}
-.fat-card.o6 .fat-title{color:var(--or)}
-.fat-card.sat .fat-title{color:var(--red)}
-.fat-desc{font-size:11px;color:var(--mu);line-height:1.55}
+/* ПІДКАЗКА */
+.hint{background:rgba(255,255,255,.7);border:1.5px solid var(--bd);border-radius:12px;padding:11px 14px;font-size:12px;color:var(--mu);line-height:1.6;margin-bottom:14px}
+.hint strong{color:var(--gd);font-weight:500}
+.key{background:linear-gradient(135deg,rgba(200,148,58,.14),rgba(255,255,255,.8));border:1.5px solid var(--gold);border-radius:14px;padding:14px 16px;margin-bottom:12px;text-align:center}
+.key-t{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:700;color:var(--ink);line-height:1.3;margin-bottom:4px}
+.key-t em{font-style:italic;color:var(--gd)}
+.key-d{font-size:12px;color:var(--mu);line-height:1.55}
 
 /* КАРТКИ ОЛІЙ */
 .oil-cards{display:flex;flex-direction:column;gap:9px}
 .oc{background:rgba(255,255,255,.7);border:1.5px solid var(--bd);border-radius:14px;overflow:hidden;backdrop-filter:blur(4px);cursor:pointer;transition:border-color .2s}
-.oc:hover{border-color:var(--bd2)}
-.oc.open{border-color:var(--bd2)}
+.oc:hover,.oc.open{border-color:var(--bd2)}
 .och{display:flex;align-items:center;gap:11px;padding:12px 14px}
 .oci{font-size:1.35rem;flex-shrink:0}
 .oct{font-size:13px;font-weight:500;color:var(--ink);flex:1;line-height:1.3}
+.oct small{display:block;font-size:10px;color:var(--mu2);font-weight:300;margin-top:2px}
 .ocd-temp{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:700;color:var(--gold);flex-shrink:0}
 .oca{font-size:1.2rem;color:var(--mu2);flex-shrink:0;transition:transform .25s}
 .oc.open .oca{transform:rotate(90deg)}
-.ocb{max-height:0;overflow:hidden;transition:max-height .35s ease}
-.oc.open .ocb{max-height:300px}
-.occ{padding:0 14px 14px;border-top:1px solid var(--bd)}
-.ofl{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mu2);margin:10px 0 3px}
+.ocb{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.oc.open .ocb{max-height:2000px}
+.oc.rec{border-color:var(--gold);background:linear-gradient(135deg,rgba(255,248,230,.95),rgba(255,255,255,.8));box-shadow:0 2px 14px rgba(200,148,58,.18)}
+.badge{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gd));color:#fff;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;font-weight:500;border-radius:20px;padding:3px 9px;margin-bottom:4px}
+.occ{padding:4px 14px 14px;border-top:1px solid var(--bd)}
+.ob{margin-top:10px}
+.ofl{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mu2);margin-bottom:3px}
 .ofv{font-size:12px;color:var(--ink2);line-height:1.6}
 .ofv strong{color:var(--bl);font-weight:500}
-.overd{margin-top:9px;border-radius:9px;padding:9px 12px;font-size:12px;line-height:1.6}
+.ofn{font-size:11px;color:var(--mu);line-height:1.5;margin-top:3px}
+.ty{margin-top:8px;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.6;color:var(--ink2)}
+.ty b{display:block;font-size:12px;font-weight:500;margin-bottom:3px}
+.pc{float:right;font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:700}
+.ty.pl{padding:7px 12px;font-size:11px;color:var(--mu);background:rgba(255,255,255,.6);border:1px dashed var(--bd2)}
+.pk{margin-top:8px;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.6}
+.pk.g{background:rgba(122,154,106,.12);border:1px solid rgba(122,154,106,.35);color:#3E6B34}
+.pk.w{background:var(--orp);border:1px solid var(--orb);color:var(--or)}
+.pk b{display:block;font-size:12px;font-weight:500;margin-bottom:2px}
+.ty.gn{background:rgba(100,200,130,.1);border:1px solid rgba(100,200,130,.3)}.ty.gn b{color:#4A7040}
+.ty.bl{background:var(--blp);border:1px solid var(--blb)}.ty.bl b{color:var(--bl)}
+.ty.or{background:var(--orp);border:1px solid var(--orb)}.ty.or b{color:var(--or)}
+.ty.rd{background:var(--redp);border:1px solid var(--redb)}.ty.rd b{color:var(--red)}
+.ty.gr{background:rgba(255,255,255,.7);border:1px solid var(--bd)}.ty.gr b{color:var(--gd)}
+.overd{margin-top:12px;border-radius:9px;padding:10px 12px;font-size:12px;line-height:1.6}
+.overd b{display:block;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;font-weight:500;margin-bottom:3px;opacity:.8}
 .overd.gd{background:rgba(58,120,168,.07);border:1px solid var(--blb);color:var(--bl)}
 .overd.ok{background:rgba(200,148,58,.07);border:1px solid var(--bd);color:var(--gd)}
 .overd.wn{background:var(--orp);border:1px solid var(--orb);color:var(--or)}
@@ -121,27 +132,11 @@ section:nth-child(even){background:linear-gradient(160deg,#F7EFE0,#F0E4CC)}
 .cert-c{flex:1;background:var(--blp);border:1.5px solid var(--blb);border-radius:12px;padding:13px 12px;text-align:center}
 .cert-n{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--bl);margin-bottom:5px}
 .cert-d{font-size:11px;color:var(--mu);line-height:1.5}
-.rf-card{background:var(--redp);border:1.5px solid var(--redb);border-radius:14px;padding:15px 15px;margin-top:12px}
+.rf-card{background:var(--redp);border:1.5px solid var(--redb);border-radius:14px;padding:15px;margin-top:12px}
 .rf-title{font-size:12px;font-weight:500;color:var(--red);margin-bottom:10px}
 .rf-row{display:flex;gap:8px;align-items:flex-start;margin-bottom:7px}
 .rf-row:last-child{margin-bottom:0}
 .rf-text{font-size:12px;color:#8A3030;line-height:1.5}
-
-/* INTRO BLOCK */
-.intro-block{background:rgba(255,255,255,.7);border:1.5px solid var(--bd);border-radius:16px;padding:16px 16px 14px;backdrop-filter:blur(4px)}
-.intro-block-top{display:flex;gap:12px;align-items:flex-start;margin-bottom:0}
-.intro-block-icon{font-size:1.4rem;flex-shrink:0;margin-top:2px}
-.intro-block-title{font-size:13px;font-weight:500;color:var(--ink);margin-bottom:3px}
-.intro-block-desc{font-size:12px;color:var(--mu);line-height:1.6}
-/* гармошка всередині intro-block */
-.intro-acc{display:flex;align-items:center;gap:8px;margin-top:12px;padding:10px 12px;background:rgba(200,148,58,.08);border:1px solid var(--bd);border-radius:10px;cursor:pointer;user-select:none;transition:background .2s}
-.intro-acc:hover{background:rgba(200,148,58,.14)}
-.ia-label{font-size:12px;color:var(--gd);flex:1;font-weight:500}
-.ia-arrow{font-size:1.2rem;color:var(--gold);transition:transform .25s;flex-shrink:0}
-.ia-body{max-height:0;overflow:hidden;transition:max-height .4s ease}
-.ia-body.op{max-height:700px}
-.ia-arrow.op{transform:rotate(90deg)}
-.ia-inner{padding:12px 0 2px}
 
 /* ПІДТРИМКА */
 .spc{background:linear-gradient(135deg,rgba(255,255,255,.8),rgba(250,246,239,.9));border:1.5px solid var(--bd2);border-radius:18px;padding:22px 18px}
@@ -179,259 +174,28 @@ section:nth-child(even){background:linear-gradient(160deg,#F7EFE0,#F0E4CC)}
   <div class="hd rv"></div>
   <p class="hs rv">Олії для смаження і як обрати якісну омегу-3 💊🍳</p>
   <div class="nav-r rv">
-    <a href="#s-oil" class="nav-p">🍳 Олії для смаження</a>
-    <a href="#s-omega" class="nav-p b">💊 Омега-3 в капсулах</a>
+    <a href="#s-plant" class="nav-p">🌿 Рослинні жири</a>
+    <a href="#s-animal" class="nav-p">🥩 Тваринні жири</a>
+    <a href="#s-omega" class="nav-p b">💊 Омега-3</a>
   </div>
 </section>
 
-<!-- ВСТУП — КЛЮЧОВІ ПОНЯТТЯ -->
-<section><div class="w">
-  <span class="ey rv">Вступ · Ключові поняття</span>
-  <h2 class="tt rv">Перш ніж<br><em>обирати</em></h2>
-  <p class="sb rv">Вибір якісної олії — це не тільки про смак, а й про здоров'я</p>
-
-  <!-- 1. ТЕМПЕРАТУРА ДИМЛЕННЯ + ГАРМОШКА -->
-  <div class="intro-block rv">
-    <div class="intro-block-top">
-      <span class="intro-block-icon">🌡️</span>
-      <div>
-        <div class="intro-block-title">Температура димлення</div>
-        <div class="intro-block-desc">Точка при якій олія починає горіти і виділяти токсичні речовини. Для смаження обирай варіанти з <strong>високим показником</strong></div>
-      </div>
-    </div>
-    <!-- гармошка -->
-    <div class="intro-acc" id="ia-temp" onclick="togIA('ia-temp')">
-      <span style="font-size:1rem">🔥</span>
-      <span class="ia-label">Температурні режими сковорідки — натискай щоб дізнатись більше</span>
-      <span class="ia-arrow" id="iaa-temp">›</span>
-    </div>
-    <div class="ia-body" id="iab-temp">
-      <div class="ia-inner">
-        <div class="oc" style="margin-bottom:8px" onclick="tog(this)">
-          <div class="och"><span class="oci">🟡</span><div class="oct">120–150°C · Слабкий вогонь</div><div class="ocd-temp" style="color:var(--sage);font-size:.85rem">Делікатне</div><div class="oca">›</div></div>
-          <div class="ocb"><div class="occ">
-            <div class="ofl">Для чого</div><div class="ofv">Яйця, томління овочів, прогрівання</div>
-            <div class="ofl">Як перевірити</div><div class="ofv">Олія ледь рухається. Крапля води — ледь шипить</div>
-            <div class="overd gd" style="background:rgba(122,154,106,.1);border-color:rgba(122,154,106,.3);color:#4A7040">✅ Підходять всі олії з температурою від 150°C</div>
-          </div></div>
-        </div>
-        <div class="oc" style="margin-bottom:8px" onclick="tog(this)">
-          <div class="och"><span class="oci">🟠</span><div class="oct">160–190°C · Середній вогонь</div><div class="ocd-temp" style="color:var(--gold);font-size:.85rem">Робоча</div><div class="oca">›</div></div>
-          <div class="ocb"><div class="occ">
-            <div class="ofl">Для чого</div><div class="ofv">Курка, котлети, сирники, рибне філе — більшість страв</div>
-            <div class="ofl">Як перевірити</div><div class="ofv">Крапля води зашипить і випарується за кілька секунд</div>
-            <div class="overd ok">💡 Оливкова рафінована, сало, качиний жир, гхі, олія авокадо</div>
-          </div></div>
-        </div>
-        <div class="oc" onclick="tog(this)">
-          <div class="och"><span class="oci">🔴</span><div class="oct">200–250°C · Сильний вогонь</div><div class="ocd-temp" style="color:var(--red);font-size:.85rem">Максимум</div><div class="oca">›</div></div>
-          <div class="ocb"><div class="occ">
-            <div class="ofl">Для чого</div><div class="ofv">Стейки, вок-смаження, швидке обсмажування</div>
-            <div class="ofl">Як перевірити</div><div class="ofv">Крапля перетворюється на кульку яка «танцює» по металу — <strong>ефект Лейденфроста</strong></div>
-            <div class="overd gd">✅ Тільки найстійкіші: авокадо (~271°C), яловичий жир (250°C), гхі (~250°C)</div>
-          </div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 2. СКЛАД ОЛІЇ — ТИПИ ЖИРІВ -->
-  <div class="intro-block rv" style="margin-top:10px">
-    <div class="intro-block-top">
-      <span class="intro-block-icon">⚖️</span>
-      <div>
-        <div class="intro-block-title">Склад олії · Тип жирних кислот</div>
-        <div class="intro-block-desc">Від типу жирів залежить вплив на здоров'я і стабільність при нагріванні</div>
-      </div>
-    </div>
-    <div class="fat-cards" style="margin-top:12px">
-      <div class="fat-card mono">
-        <span class="fat-icon">💙</span>
-        <div>
-          <div class="fat-title" style="color:var(--bl)">Мононенасичені · Омега-9</div>
-          <div class="fat-desc">Підтримують серце і судини · знижують «поганий» холестерин · покращують чутливість до інсуліну · багаті на вітаміни A, D, E</div>
-        </div>
-      </div>
-      <div class="fat-card o3">
-        <span class="fat-icon">🐟</span>
-        <div>
-          <div class="fat-title" style="color:#4A7040">Поліненасичені · Омега-3</div>
-          <div class="fat-desc">Протизапальна дія · покращують роботу мозку · підтримують зір і серцево-судинну систему</div>
-        </div>
-      </div>
-      <div class="fat-card o6">
-        <span class="fat-icon">⚠️</span>
-        <div>
-          <div class="fat-title">Поліненасичені · Омега-6</div>
-          <div class="fat-desc">У нормі — потрібні. У надлишку — провокують запалення в організмі</div>
-        </div>
-      </div>
-      <div class="fat-card sat">
-        <span class="fat-icon">❗</span>
-        <div>
-          <div class="fat-title">Насичені жири</div>
-          <div class="fat-desc">Підвищують «поганий» холестерин · збільшують ризик серцево-судинних захворювань · сприяють накопиченню вісцерального жиру</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 3. ВИРОБНИЦТВО — РАФІНОВАНА / НЕРАФІНОВАНА -->
-  <div class="intro-block rv" style="margin-top:10px">
-    <div class="intro-block-top">
-      <span class="intro-block-icon">⚗️</span>
-      <div>
-        <div class="intro-block-title">Процес виробництва олії</div>
-        <div class="intro-block-desc">Рафінована чи нерафінована — від цього залежить де використовувати</div>
-      </div>
-    </div>
-    <div class="fat-cards" style="margin-top:12px">
-      <div class="fat-card mono">
-        <span class="fat-icon">🔥</span>
-        <div>
-          <div class="fat-title" style="color:var(--bl)">Рафінована — для смаження</div>
-          <div class="fat-desc">Хімічна та парова обробка, видалення домішок. Вища температура димлення — стабільна при нагріванні</div>
-        </div>
-      </div>
-      <div class="fat-card o6">
-        <span class="fat-icon">🥗</span>
-        <div>
-          <div class="fat-title">Нерафінована олія</div>
-          <div class="fat-desc">Холодний віджим, тільки механічна фільтрація без хімічної обробки.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-</div></section>
-
-<!-- РОСЛИННІ ОЛІЇ -->
-<section id="s-oil"><div class="w">
-  <span class="ey rv">Гайд 1 · Рослинні олії</span>
-  <h2 class="tt rv">Рослинні олії —<br><em>детально</em></h2>
-  <p class="sb rv">Натискай на кожну — склад і вердикт</p>
-
-  <div class="oil-cards rv">
-
-    <div class="oc" onclick="tog(this)">
-      <div class="och"><span class="oci">🥑</span><div class="oct">Масло авокадо</div><div class="ocd-temp">190–271°C</div><div class="oca">›</div></div>
-      <div class="ocb"><div class="occ">
-        <div class="ofl">Температура</div>
-        <div class="ofv">Рафінована — ~271°C · Нерафінована — 190–204°C</div>
-        <div class="ofl">Склад жирів</div>
-        <div class="ofv">Переважно <strong>мононенасичені (омега-9)</strong> — корисні для серця і судин</div>
-        <div class="overd gd">✅ Рафінована — золотий стандарт для будь-якого смаження</div>
-      </div></div>
-    </div>
-
-    <div class="oc" onclick="tog(this)">
-      <div class="och"><span class="oci">🫒</span><div class="oct">Оливкова олія</div><div class="ocd-temp">190–240°C</div><div class="oca">›</div></div>
-      <div class="ocb"><div class="occ">
-        <div class="ofl">Температура залежно від виду</div>
-        <div class="ofv">Extra Virgin — ~190°C · Virgin — ~200°C · Рафінована (Pure/Light) — ~230°C · Pomace (з макухи) — ~240°C</div>
-        <div class="ofl">Склад жирів</div>
-        <div class="ofv"><strong>Омега-9 — 70–80%</strong> (для серця) · Поліненасичені — 8–12% · Насичені — 8–14%</div>
-        <div class="overd ok">💡 <strong>Для смаження і тушкування — рафінована.</strong> Extra Virgin тільки в салат або після приготування</div>
-      </div></div>
-    </div>
-
-    <div class="oc" onclick="tog(this)">
-      <div class="och"><span class="oci">🌻</span><div class="oct">Соняшникова олія</div><div class="ocd-temp">107–230°C</div><div class="oca">›</div></div>
-      <div class="ocb"><div class="occ">
-        <div class="ofl">Температура</div>
-        <div class="ofv">Рафінована — ~230°C · <strong>Нерафінована — ~107°C (не для смаження!)</strong></div>
-        <div class="ofl">Склад жирів</div>
-        <div class="ofv">Переважають <strong>омега-6</strong> — у надлишку провокують запалення</div>
-        <div class="overd bd">❌ Нерафінована — токсична при нагріванні. Рафінована — головна причина дисбалансу омега-3/6</div>
-      </div></div>
-    </div>
-
-    <div class="oc" onclick="tog(this)">
-      <div class="och"><span class="oci">🥥</span><div class="oct">Кокосове масло</div><div class="ocd-temp">177–232°C</div><div class="oca">›</div></div>
-      <div class="ocb"><div class="occ">
-        <div class="ofl">Температура</div>
-        <div class="ofv">Нерафіноване — ~177°C · Рафіноване — ~232°C</div>
-        <div class="ofl">Склад жирів</div>
-        <div class="ofv"><strong>Насичені — 82–90%</strong> (лауринова кислота) · Омега-9 — ~6% · Омега-6 — ~2%</div>
-        <div class="overd wn">⚠️ Не найкращий варіант через надзвичайно високий вміст насичених жирів</div>
-      </div></div>
-    </div>
-
-  </div>
+<!-- РОСЛИННІ ЖИРИ -->
+<section id="s-plant"><div class="w">
+  <span class="ey rv">Гайд 1 · Рослинні жири</span>
+  <h2 class="tt rv">Рослинні жири<br><em>натисни на олію</em></h2>
+  <p class="sb rv">Усередині — температура, склад, виробництво і моя рекомендація</p>
+  <div class="key rv"><div class="key-t">Усі олії корисні, <em>але смажити можна не на всіх</em></div><div class="key-d">Одні створені для сковорідки, інші — для салатів і холодних страв. Усередині кожної картки видно, для чого вона підходить.</div></div>
+  <div class="hint rv">🌡️ <strong>Температура димлення</strong> — точка, при якій олія починає горіти й виділяти токсичні речовини. Для смаження обирай олії з <strong>високим показником</strong>.</div>
+  <div class="oil-cards rv" id="plant"></div>
 </div></section>
 
 <!-- ТВАРИННІ ЖИРИ -->
-<section><div class="w">
+<section id="s-animal"><div class="w">
   <span class="ey rv">Гайд 1 · Тваринні жири</span>
-  <h2 class="tt rv">Тваринні жири<br><em>та гхі</em></h2>
-  <p class="sb rv">Стабільні при нагріванні — недооцінений вибір</p>
-
-  <div class="oil-cards rv">
-
-    <div class="oc" onclick="tog(this)">
-      <div class="och"><span class="oci">🧈</span><div class="oct">Масло гхі (топлене)</div><div class="ocd-temp">~250°C</div><div class="oca">›</div></div>
-      <div class="ocb"><div class="occ">
-        <div class="ofl">Особливість</div>
-        <div class="ofv">Не рафінована і не нерафінована — окремий процес через термічну обробку. <strong>Без лактози та казеїну</strong> — підходить при непереносимості молочних</div>
-        <div class="ofl">Склад жирів</div>
-        <div class="ofv">Основа — <strong>насичені жири</strong>. Стабільні при нагріванні</div>
-        <div class="overd wn">⚠️ Висока температура — добре. Але <strong>не найкращий варіант</strong> через надзвичайно високий вміст насичених жирів</div>
-      </div></div>
-    </div>
-
-    <div class="oc" onclick="tog(this)">
-      <div class="och"><span class="oci">🥩</span><div class="oct">Смалець та Сало</div><div class="ocd-temp">182–190°C</div><div class="oca">›</div></div>
-      <div class="ocb"><div class="occ">
-        <div class="ofl">Температура</div>
-        <div class="ofv">Смалець — ~182°C · Сало — ~190°C</div>
-        <div class="ofl">Склад жирів</div>
-        <div class="ofv"><strong>Насичені — 40–45%</strong> · <strong>Мононенасичені — 45–50%</strong> (як в оливковій!)</div>
-        <div class="overd gd">✅ Стійкі до окислення. Тушкування і обсмажування на середньому вогні</div>
-      </div></div>
-    </div>
-
-    <div class="oc" onclick="tog(this)">
-      <div class="och"><span class="oci">🦆</span><div class="oct">Качиний жир</div><div class="ocd-temp">190–200°C</div><div class="oca">›</div></div>
-      <div class="ocb"><div class="occ">
-        <div class="ofl">Склад жирів</div>
-        <div class="ofv"><strong>Мононенасичені — ~50%</strong> (як в оливковій!) · Насичені — ~35% · Поліненасичені — ~15%</div>
-        <div class="ofl">Додатково</div>
-        <div class="ofv">Містить вітаміни A, D, E та омега-9 — корисна для серця і судин</div>
-        <div class="overd gd">✅ Стабільний мононенасичений жир.</div>
-      </div></div>
-    </div>
-
-    <div class="oc" onclick="tog(this)">
-      <div class="och"><span class="oci">🐄</span><div class="oct">Яловичий жир (топлений)</div><div class="ocd-temp">200–250°C</div><div class="oca">›</div></div>
-      <div class="ocb"><div class="occ">
-        <div class="ofl">Склад жирів</div>
-        <div class="ofv"><strong>Насичені — ~50–52%</strong> · Мононенасичені — ~42–44%</div>
-        <div class="ofl">Використання</div>
-        <div class="ofv">Дуже стабільний при нагріванні — ідеальний для фритюру і дуже високих температур</div>
-        <div class="overd gd">✅ Один з найстабільніших для смаження при максимальних температурах</div>
-      </div></div>
-    </div>
-
-  </div>
-</div></section>
-
-<!-- ВИСНОВОК -->
-<section><div class="w">
-  <span class="ey rv">Висновок</span>
-  <h2 class="tt rv">Коротка<br><em>шпаргалка</em></h2>
-
-  <div class="sum-card rv">
-    <div class="sum-title">💡 Мій вибір для кухні</div>
-    <div class="sum-row"><span class="sum-icon">🔥</span><div class="sum-text"><strong>Висока температура:</strong> олія авокадо рафінована, рафінована оливкова олія</div></div>
-    <div class="sum-row"><span class="sum-icon">🌡️</span><div class="sum-text"><strong>Середня температура:</strong> качиний жир, оливкова Virgin.</div></div>
-    <div class="sum-row"><span class="sum-icon">🥗</span><div class="sum-text"><strong>Тільки холодна їжа:</strong> льняна олія, Extra Virgin.</div></div>
-    <div class="sum-row"><span class="sum-icon">❌</span><div class="sum-text"><strong>Уникати:</strong>будь-яка повторно нагріта олія</div></div>
-  </div>
-
-  <div class="sum-card rv" style="margin-top:10px;background:var(--redp);border-color:var(--redb)">
-    <div class="sum-title" style="color:var(--red)">⚠️ Про соняшникову рафіновану</div>
-    <div style="font-size:12px;color:#8A3030;line-height:1.65">Технічно підходить за температурою (~230°C) — але переважно складається з омега-6. При щоденному використанні порушує баланс і провокує запалення. Краща альтернатива — оливкова або авокадо.</div>
-  </div>
+  <h2 class="tt rv">Тваринні жири<br><em>натисни на жир</em></h2>
+  <p class="sb rv">Стабільні при нагріванні — недооцінений вибір. Корисні, але важливо знати, на яких можна смажити</p>
+  <div class="oil-cards rv" id="animal"></div>
 </div></section>
 
 <!-- ОМЕГА-3 В КАПСУЛАХ -->
@@ -439,66 +203,41 @@ section:nth-child(even){background:linear-gradient(160deg,#F7EFE0,#F0E4CC)}
   <span class="ey bl rv">Гайд 2 · Омега-3 в капсулах</span>
   <h2 class="tt rv">Як обрати<br><em class="bl">якісну омегу-3</em></h2>
   <p class="sb rv">Не всі добавки однаково корисні — ось чекліст</p>
-
   <div class="cap-card rv">
     <div class="cap-top">
       <div class="cap-top-title">✅ На що дивитися в складі</div>
       <div class="cap-top-sub">Перевіряй кожен пункт перед покупкою</div>
     </div>
     <div class="cap-list">
-      <div class="cap-row">
-        <div class="cap-num">1</div>
-        <div>
-          <div class="cap-title">EPA та DHA — чим більше тим краще</div>
-          <div class="cap-desc">Шукай сумарний вміст EPA+DHA на капсулу. <strong>Мінімум 500 мг</strong> на добову дозу</div>
-          <span class="cap-tag">EPA+DHA ≥ 500 мг/доза</span>
-        </div>
-      </div>
-      <div class="cap-row">
-        <div class="cap-num">2</div>
-        <div>
-          <div class="cap-title">Токоферол (Вітамін E) у складі</div>
-          <div class="cap-desc">Захищає омега-3 від окислення всередині капсули. Без нього жир може гіркнути і втрачати властивості</div>
-          <span class="cap-tag">Tocopherol / Вітамін E</span>
-        </div>
-      </div>
-      <div class="cap-row">
-        <div class="cap-num">3</div>
-        <div>
-          <div class="cap-title">Звідки отриманий риб'ячий жир</div>
-          <div class="cap-desc">Перевагу дрібній рибі — анчоуси, сардини, скумбрія. Менше важких металів і ртуті</div>
-          <span class="cap-tag">Anchovies / Sardines</span>
-        </div>
-      </div>
-      <div class="cap-row">
-        <div class="cap-num">4</div>
-        <div>
-          <div class="cap-title">Форма: TG краще ніж EE</div>
-          <div class="cap-desc"><strong>TG (тригліцеридна)</strong> — натуральна, засвоюється набагато краще. <strong>EE (етиловий ефір)</strong> — дешева у виробництві, засвоюється гірше</div>
-          <span class="cap-tag">TG form / Triglyceride</span>
-        </div>
-      </div>
+      <div class="cap-row"><div class="cap-num">1</div><div>
+        <div class="cap-title">EPA та DHA — чим більше тим краще</div>
+        <div class="cap-desc">Шукай сумарний вміст EPA+DHA на капсулу. <strong>Мінімум 500 мг</strong> на добову дозу</div>
+        <span class="cap-tag">EPA+DHA ≥ 500 мг/доза</span></div></div>
+      <div class="cap-row"><div class="cap-num">2</div><div>
+        <div class="cap-title">Токоферол (Вітамін E) у складі</div>
+        <div class="cap-desc">Захищає омега-3 від окислення всередині капсули. Без нього жир може гіркнути і втрачати властивості</div>
+        <span class="cap-tag">Tocopherol / Вітамін E</span></div></div>
+      <div class="cap-row"><div class="cap-num">3</div><div>
+        <div class="cap-title">Звідки отриманий риб'ячий жир</div>
+        <div class="cap-desc">Перевагу дрібній рибі — анчоуси, сардини, скумбрія. Менше важких металів і ртуті</div>
+        <span class="cap-tag">Anchovies / Sardines</span></div></div>
+      <div class="cap-row"><div class="cap-num">4</div><div>
+        <div class="cap-title">Форма: TG краще ніж EE</div>
+        <div class="cap-desc"><strong>TG (тригліцеридна)</strong> — натуральна, засвоюється набагато краще. <strong>EE (етиловий ефір)</strong> — дешева у виробництві, засвоюється гірше</div>
+        <span class="cap-tag">TG form / Triglyceride</span></div></div>
     </div>
   </div>
-
   <div class="cert-row rv">
-    <div class="cert-c">
-      <div class="cert-n">IFOS</div>
-      <div class="cert-d">International Fish Oil Standards — найвищий стандарт якості риб'ячого жиру у світі</div>
-    </div>
-    <div class="cert-c">
-      <div class="cert-n">GMP</div>
-      <div class="cert-d">Good Manufacturing Practice — гарантує що в капсулі дійсно те що написано на упаковці</div>
-    </div>
+    <div class="cert-c"><div class="cert-n">IFOS</div><div class="cert-d">International Fish Oil Standards — найвищий стандарт якості риб'ячого жиру у світі</div></div>
+    <div class="cert-c"><div class="cert-n">GMP</div><div class="cert-d">Good Manufacturing Practice — гарантує що в капсулі дійсно те що написано на упаковці</div></div>
   </div>
-
   <div class="rf-card rv">
     <div class="rf-title">❌ Червоні прапорці — не купуй якщо є хоч одне</div>
-    <div class="rf-row"><span style="font-size:.9rem;flex-shrink:0">🚩</span><div class="rf-text">Написано «риб'ячий жир» без вказівки EPA і DHA — невідомо що всередині</div></div>
-    <div class="rf-row"><span style="font-size:.9rem;flex-shrink:0">🚩</span><div class="rf-text">Вказано лише «omega-3» без розбивки — може бути ALA яка погано засвоюється</div></div>
-    <div class="rf-row"><span style="font-size:.9rem;flex-shrink:0">🚩</span><div class="rf-text">Форма EE (ethyl ester) — дешевий і менш ефективний варіант</div></div>
-    <div class="rf-row"><span style="font-size:.9rem;flex-shrink:0">🚩</span><div class="rf-text">Немає сертифікату IFOS або GMP — якість не підтверджена</div></div>
-    <div class="rf-row"><span style="font-size:.9rem;flex-shrink:0">🚩</span><div class="rf-text">Сильний запах риби при відкритті — знак окислення, жир зіпсований</div></div>
+    <div class="rf-row"><span>🚩</span><div class="rf-text">Написано «риб'ячий жир» без вказівки EPA і DHA — невідомо що всередині</div></div>
+    <div class="rf-row"><span>🚩</span><div class="rf-text">Вказано лише «omega-3» без розбивки — може бути ALA яка погано засвоюється</div></div>
+    <div class="rf-row"><span>🚩</span><div class="rf-text">Форма EE (ethyl ester) — дешевий і менш ефективний варіант</div></div>
+    <div class="rf-row"><span>🚩</span><div class="rf-text">Немає сертифікату IFOS або GMP — якість не підтверджена</div></div>
+    <div class="rf-row"><span>🚩</span><div class="rf-text">Сильний запах риби при відкритті — знак окислення, жир зіпсований</div></div>
   </div>
 </div></section>
 
@@ -525,16 +264,79 @@ section:nth-child(even){background:linear-gradient(160deg,#F7EFE0,#F0E4CC)}
 </section>
 
 <script>
+/* Дані карток: t = температура, f = склад, p = виробництво (необов'язково), r = [клас, текст] */
+const T={
+ o9:['bl','💙 Мононенасичені жири · Омега-9','Підтримують здоров’я серця: знижують рівень «поганого» холестерину (ЛПНЩ) та підвищують «хороший» (ЛПВЩ). Покращують чутливість до інсуліну. Багаті на вітаміни A, D, E та антиоксиданти, які захищають клітини від пошкодження.'],
+ o3:['gn','🐟 Поліненасичені жири · Омега-3','Мають протизапальну дію, покращують роботу мозку, підтримують зір та серцево-судинну систему.'],
+ o6:['or','⚠️ Поліненасичені жири · Омега-6','Беруть участь у процесах регенерації, але їх надлишок може спричинити запальні процеси.'],
+ poly:['gr','🧬 Поліненасичені жири','• <strong>Омега-3</strong> – мають протизапальну дію, покращують роботу мозку, підтримують зір та серцево-судинну систему.<br>• <strong>Омега-6</strong> – беруть участь у процесах регенерації, але їх надлишок може спричинити запальні процеси.'],
+ sat:['rd','❗ Насичені жири','• Підвищують рівень «поганого» холестерину (ЛПНЩ)<br>• Збільшують ризик серцево-судинних захворювань<br>• Сприяють накопиченню вісцерального жиру (навколо органів)']
+};
+const PROD='<div class="pk g"><b>✅ Нерафінована — краща</b>Отримується методом холодного віджиму, проходить лише механічну фільтрацію без додаткової обробки. Зберігає більше вітамінів і мінералів.</div><div class="pk w"><b>⚠️ Рафінована — гірша за якістю</b>Проходить кілька етапів очищення, включаючи хімічну та парову обробку, що видаляє домішки та небажані речовини.</div>';
+const PLANT=[
+ {rec:1,i:'🥑',n:'Масло авокадо',s:'Омега-9',d:'190–271°C',
+  t:'Рафінована — ~271°C · Нерафінована — 190–204°C',
+  c:[['o9','переважають']],
+  fr:'<strong>Звичайна жарка — 160–180°C.</strong> Тому нерафінована підходить ідеально. Якщо сильний вогонь, стейки або вок — рафінована.',
+  r:['gd','✅ <strong>Нерафінована — золотий стандарт для смаження.</strong>']},
+ {rec:1,i:'🫒',n:'Оливкова олія',s:'Омега-9',d:'190–240°C',
+  t:'Extra Virgin — ~190°C · Virgin — ~200°C · Рафінована (Pure/Light) — ~230°C · Pomace (з макухи) — ~240°C',
+  c:[['o9','70–80%'],['sat','8–14%'],['poly','8–12%']],
+  r:['gd','✅ <strong>Нерафінована (Extra Virgin) — золотий стандарт</strong> і для жарки, і для салатів. Для звичайної жарки (160–180°C) вона підходить (~190°C), головне не перегрівати. Для сильного вогню (стейки, вок) — рафінована.']},
+ {i:'🌻',n:'Соняшникова олія',s:'Омега-6',d:'107–230°C',
+  t:'Рафінована — ~230°C · <strong>Нерафінована — ~107°C (не для смаження!)</strong>',
+  c:[['o6','переважають']],
+  r:['bd','❌ Нерафінована за якістю краща, але тільки для холодних страв: при нагріванні токсична. Для звичайної жарки (160–180°C) технічно підходить лише рафінована, але через омега-6 при щоденному використанні вона порушує баланс омега-3/6 і провокує запалення. Краща альтернатива — оливкова або авокадо.']},
+ {i:'🥥',n:'Кокосове масло',s:'Насичені',d:'177–232°C',
+  t:'Нерафіноване — ~177°C · Рафіноване — ~232°C',
+  c:[['sat','82–90%'],['o9','~6%'],['o6','~2%']],
+  r:['wn','⚠️ Не найкращий варіант через надзвичайно високий вміст насичених жирів. Якщо береш — нерафіноване (холодний віджим). Для звичайної жарки (160–180°C) воно на самій межі (~177°C), не перегрівай. Для сильного вогню — рафіноване.']}
+ ,{i:'🌾',n:'Льняна олія',s:'Омега-3',d:'~107°C',
+  t:'Нерафінована — ~107°C (не для смаження!)',
+  c:[['o3','~53–60%'],['o9','~18–20%'],['o6','~14–16%'],['sat','~9–10%']],
+  fr:'<strong>Смажити не можна</strong> — олія димить уже при ~107°C. Тільки холодні страви: салати, каші, заправки, або додавай у вже готову страву.',
+  st:'<strong>Завжди зберігай у холодильнику</strong> — льняна олія дуже швидко окислюється. Тримай у темній пляшці, щільно закритою. Після відкриття використай приблизно за 4–6 тижнів. Якщо з’явився гіркий запах чи присмак — олія зіпсована.',
+  r:['ok','✅ Дуже корисна олія, багата на омега-3, але тільки для холодних страв. Обирай нерафіновану, холодного віджиму.']}
+];
+const ANIMAL=[
+ {i:'🧈',n:'Масло гхі (топлене)',s:'Насичені',d:'~250°C',
+  t:'~250°C',
+  c:[['sat','основа']],
+  p:'Не рафіноване і не нерафіноване — окремий процес через термічну обробку. <strong>Без лактози та казеїну</strong> — підходить при непереносимості молочних',
+  r:['wn','⚠️ Висока температура — добре. Але <strong>не найкращий варіант</strong> через надзвичайно високий вміст насичених жирів. Підходить і для звичайної жарки (160–180°C), і для сильного вогню.']},
+ {i:'🥩',n:'Смалець та Сало',s:'Омега-9 + насичені',d:'182–190°C',
+  t:'Смалець — ~182°C · Сало — ~190°C',
+  c:[['sat','40–45%'],['o9','45–50% (як в оливковій!)']],
+  r:['gd','✅ Стійкі до окислення. Підходять для звичайної жарки (160–180°C), тушкування і обсмажування на середньому вогні.']},
+ {i:'🦆',n:'Качиний жир',s:'Омега-9',d:'190–200°C',
+  t:'190–200°C',
+  c:[['o9','~50% (як в оливковій!)'],['sat','~35%'],['poly','~15%']],
+  r:['gd','✅ Стабільний мононенасичений жир. Підходить для звичайної жарки (160–180°C): курка, котлети, овочі.']},
+ {i:'🐄',n:'Яловичий жир (топлений)',s:'Насичені + омега-9',d:'200–250°C',
+  t:'200–250°C',
+  c:[['sat','50–52%'],['o9','42–44%']],
+  r:['gd','✅ Один з найстабільніших для смаження при максимальних температурах. Підходить і для звичайної жарки (160–180°C), і для фритюру та сильного вогню.']}
+];
+function card(o){
+  const comp=o.c.map(([k,v])=>T[k]?`<div class="ty ${T[k][0]}"><b>${T[k][1]} <span class="pc">${v}</span></b>${T[k][2]}</div>`:`<div class="ty pl">${k} — ${v}</div>`).join('');
+  const prod=PLANT.includes(o)?`<div class="ob"><div class="ofl">⚗️ Процес виробництва</div>${PROD}</div>`:(o.p?`<div class="ob"><div class="ofl">⚗️ Виробництво</div><div class="ofv">${o.p}</div></div>`:'');
+  return `<div class="oc${o.rec?' rec':''}" onclick="tog(this)">
+  <div class="och"><span class="oci">${o.i}</span><div class="oct">${o.rec?'<span class="badge">⭐ Рекомендую</span><br>':''}${o.n}<small>${o.s}</small></div><div class="ocd-temp">${o.d}</div><div class="oca">›</div></div>
+  <div class="ocb"><div class="occ">
+    <div class="ob"><div class="ofl">🌡️ Температура димлення</div><div class="ofv">${o.t}</div></div>
+    <div class="ob"><div class="ofl">⚖️ Склад жирів</div>${comp}</div>
+    ${prod}
+    ${o.fr?`<div class="ob"><div class="ofl">🔥 Яка жарка</div><div class="ofv">${o.fr}</div></div>`:''}
+    ${o.st?`<div class="ty bl" style="margin-top:10px"><b>🧊 Зберігання</b>${o.st}</div>`:''}
+    <div class="overd ${o.r[0]}"><b>💬 Моя рекомендація</b>${o.r[1]}</div>
+  </div></div></div>`;
+}
+document.getElementById('plant').innerHTML=PLANT.map(card).join('');
+document.getElementById('animal').innerHTML=ANIMAL.map(card).join('');
+function tog(c){c.classList.toggle('open')}
 window.addEventListener('scroll',()=>{const s=document.documentElement.scrollTop,h=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById('pb').style.width=(s/h*100)+'%'});
 const ob=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('on')})},{threshold:.08});
 document.querySelectorAll('.rv').forEach(el=>ob.observe(el));
-function tog(c){c.classList.toggle('open')}
-function togIA(id){
-  const body=document.getElementById('iab-'+id.replace('ia-',''));
-  const arrow=document.getElementById('iaa-'+id.replace('ia-',''));
-  body.classList.toggle('op');
-  arrow.classList.toggle('op');
-}
 </script>
 </body>
 </html>
